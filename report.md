@@ -1,8 +1,8 @@
 # Daily bot (paper only)
 
-Day checked: 2026-12-25
+Day checked: 2026-12-26
 
-**Regime:** BTC 49879 is below its 50-day average 56651, so **shorts only**.
+**Regime:** BTC 49332 is below its 50-day average 56121, so **shorts only**.
 
 ## Today
 - Nothing to do.
