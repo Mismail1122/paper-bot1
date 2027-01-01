@@ -1,6 +1,10 @@
 {
  "start": 1798070400000,
- "seen": {},
+ "seen": {
+  "ONDO|2026-12-31": "on time"
+ },
  "closed": [],
- "announced": []
+ "announced": [
+  "ONDO|2026-12-31"
+ ]
 }
